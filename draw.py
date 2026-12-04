@@ -212,7 +212,7 @@ PANELS = [
      "Huang grilled for 3 hours in Senate over China chips",
      "",
      "Subpoena threat over China chips.",
-     "USA TODAY \u00b7 REUTERS", "CONFIRMED", "EVENING", ""),
+     "NY POST \u00b7 REUTERS", "CONFIRMED", "EVENING", ""),
     (6, "MIDDLE EAST", "HUMANITARIAN",
      "Gaza storm floods 2,800 shelters, 20,000 tents",
      "",
@@ -770,9 +770,9 @@ def scene_aid(draw, box, group):
                       (sx0 + w * sw / 2, y0 + h * 0.50)], fill=(150, 132, 95))
         draw.arc([sx0, y0 + h * 0.58, sx0 + w * sw, y0 + h * 0.72],
                  180, 360, fill=(120, 105, 80), width=2)
-    draw.rectangle([x0 + w * 0.72, y0 + h * 0.52, x0 + w * 0.94, y0 + h * 0.86],
+    draw.rectangle([x0 + w * 0.66, y0 + h * 0.40, x0 + w * 0.88, y0 + h * 0.72],
                    fill=(28, 90, 180))
-    put(draw, (x0 + w * 0.83, y0 + h * 0.62), "UN", sans_b(20), WHITE,
+    put(draw, (x0 + w * 0.77, y0 + h * 0.46), "UN", sans_b(20), WHITE,
         anchor="ma", group=group, label="un-crate")
     _scene_frame(draw, box, group)
 
@@ -1070,7 +1070,7 @@ SMALL_W, SMALL_SCENE_H = 196, 88
 GAP = 3
 
 FOOTER_SOURCES = ("SOURCES: AP \u00b7 REUTERS \u00b7 BBC \u00b7 AL JAZEERA \u00b7 "
-                  "GUARDIAN \u00b7 KCNA \u00b7 USA TODAY \u00b7 THE NATIONAL \u00b7 "
+                  "GUARDIAN \u00b7 KCNA \u00b7 NY POST \u00b7 THE NATIONAL \u00b7 "
                   "CHESS.COM \u00b7 BLS \u00b7 CNBC \u00b7 ABC \u00b7 RNZ \u00b7 HINDU \u00b7 "
                   "UNDP \u00b7 AFP \u00b7 CAIXIN \u00b7 FIFA \u00b7 ADB \u00b7 YONHAP")
 

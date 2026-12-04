@@ -25,8 +25,8 @@
 # byte-identical output across runs: no network, no clock, no randomness.
 #
 # Verified entry.png for this commit:
-#   sha256 e1bd421ba1a36c1c4ce467f3c7114bd7bc398471f9aebe19426c56ba5969e5d6
-#   1024x1024, 203163 bytes, deterministic across runs.
+#   sha256 c06d0d9a1f5dc8db207f712b7febca005df49a337c6714559d7b9e2d21d9462b
+#   1024x1024, 203407 bytes, deterministic across runs.
 #   Visual QA passed at 1024, 512 and 300px: masthead date, timed-events
 #   strip, 13 labelled scenes matched 13/13 to their headlines from
 #   crops, ALSO list 14-30, map + DATE CHECK, zero text overlaps, zero
